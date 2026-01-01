@@ -490,3 +490,30 @@ footer {
 }
 
 
+/* ====== Responsive ====== */
+@media (max-width: 1024px) {
+    nav { flex-direction: column; gap: 15px; }
+    nav ul { flex-direction: column; gap: 10px; text-align: center; }
+    .auth-buttons { margin-top: 10px; }
+    .hero { flex-direction: column; text-align: center; margin: 30px auto; }
+    .hero-text { max-width: 100%; }
+    .hero-image img { width: 250px; height: 250px; margin: 20px 0; }
+    .content { flex-direction: column; text-align: center; }
+    .text, .image { width: 100%; margin: 10px 0; }
+    .dishes-container { flex-direction: column; align-items: center; }
+    .dish-card { width: 80%; margin-bottom: 20px; }
+    .c, .cA, .cb { flex-direction: column; width: 90%; }
+    .image-section, .form-section { width: 100%; }
+    .image-section img { height: auto; }
+    button, .h, .add-to-cart { width: 100%; }
+    .ainer { flex-direction: column; text-align: center; }
+}
+
+@media (max-width: 480px) {
+    .hero-text h1 { font-size: 28px; }
+    .hero-text p, .text p { font-size: 14px; }
+    .dish-card h3 { font-size: 16px; }
+    .dish-card p, .price { font-size: 12px; }
+    .container h1 { font-size: 24px; padding: 15px 25px; border-radius: 30px; }
+    .add-to-cart { font-size: 16px; padding: 10px; }
+}
